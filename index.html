@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piston House – Motorcycle Service, Accessories and Custom Builds</title>
+<meta name="claude:search" content="Website for Piston House, a motorcycle garage in Mundhwa, Pune that services, accessorises and customises Royal Enfield, Harley-Davidson, Kawasaki, BMW and Ducati bikes. Visitors browse brands and models, service prices, a custom build gallery and accessories, then book a service or send a custom-build enquiry. Black, red and white automotive garage look with illustrated bikes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, workshop-proud, straight talk on prices
+   IDEA: a garage's job board and parts wall: red on black, stamped steel labels
+   PICTURE: illustrated bikes standing on a lit workshop floor
+   COLOUR and TYPE: black #0b0b0c, garage red #d7141a, white; Oswald headings, Barlow text
+   LAYOUT: full-width bands, sticky nav, cards on grids, forms in one calm column */
+:root{color-scheme:dark;--bg:#0b0b0c;--bg2:#151517;--panel:#1c1c1f;--line:#2c2c30;--ink:#f4f4f2;--mute:#a7a7ad;--red:#d7141a;--red2:#ff3b30;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance;font-weight:700}
+h2{font-size:clamp(32px,4.5vw,48px)}h3{font-size:22px;font-weight:500}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:12px 0 32px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:6px;font:600 16px Barlow,sans-serif;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#fff;cursor:pointer}
+.btn:hover{background:var(--red2);border-color:var(--red2)}.btn.ghost{background:transparent;border-color:#fff}.btn.ghost:hover{background:#fff;color:#000}
+:focus-visible{outline:3px solid var(--red2);outline-offset:2px}
+.note{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font:700 22px Oswald,sans-serif;text-decoration:none;letter-spacing:.5px}
+.logo span{color:var(--red)}
+.links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.links a{text-decoration:none;color:var(--mute);font-weight:600}.links a:hover{color:#fff}
+.links .btn{color:#fff;min-height:42px;padding:0 18px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);background:none;border-radius:6px;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:900px){.burger{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg2);border-bottom:1px solid var(--line);padding:8px 16px 16px}
+.links.open{display:flex}.links a{padding:12px 4px;border-bottom:1px solid var(--line)}.links .btn{margin-top:12px}}
+</style>
+<header class="nav">
+ <div class="wrap">
+  <a class="logo" href="#home" aria-label="Piston House home">
+   <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="9" y="3" width="16" height="14" rx="3" fill="#d7141a"/><rect x="9" y="7" width="16" height="2" fill="#0b0b0c"/><rect x="9" y="11" width="16" height="2" fill="#0b0b0c"/><rect x="15" y="17" width="4" height="9" fill="#fff"/><circle cx="17" cy="28" r="4" fill="none" stroke="#fff" stroke-width="2.5"/></svg>
+   PISTON <span>HOUSE</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="links" id="links">
+   <a href="#brands">Brands</a><a href="#services">Services</a><a href="#builds">Custom Builds</a><a href="#accessories">Accessories</a><a href="#contact">Contact</a>
+   <a class="btn" href="#book">Book a Service</a>
+  </nav>
+ </div>
+</header>
+
+<style>
+.hero{position:relative;background:radial-gradient(ellipse 60% 70% at 72% 55%,#3a0b0d 0%,transparent 70%),var(--bg);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center;min-height:min(78vh,680px)}
+.hero h1{font-size:clamp(42px,6.4vw,76px);text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{color:var(--mute);font-size:18px;max-width:48ch;margin:18px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stage{position:relative}
+.stage::after{content:"";position:absolute;left:4%;right:4%;bottom:6%;height:3px;background:linear-gradient(90deg,transparent,var(--red),transparent)}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;color:var(--mute);font-size:14px}
+.facts b{display:block;font:700 26px Oswald,sans-serif;color:#fff}
+.strip{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;padding:22px 16px;background:var(--red);font:700 clamp(16px,2vw,22px) Oswald,sans-serif;text-transform:uppercase;letter-spacing:1px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:24px}.stage{order:-1}}
+</style>
+<section class="hero band" id="home">
+ <div class="wrap">
+  <div>
+   <div class="eyebrow">Independent motorcycle workshop · Pune</div><h1>Big bikes.<br><em>Built right.</em></h1>
+   <p>Servicing, accessories and custom builds for Royal Enfield, Harley-Davidson, Kawasaki, BMW and Ducati, in Mundhwa, Pune. Clear prices, trained hands, and pick-up and drop within 15 km.</p>
+   <div class="cta"><a class="btn" href="#book">Book a Service</a><a class="btn ghost" href="#custom">Start a Custom Build</a></div>
+   <div class="facts"><div><b>5</b>brands serviced</div><div><b>40+</b>models covered</div><div><b>Mon–Sat</b>9:30 am – 8 pm</div></div>
+  </div>
+  <div class="stage" id="heroBike" aria-label="Decorative motorcycle illustration"></div>
+ </div>
+</section>
+<div class="strip" aria-label="Brands serviced"><span>Royal Enfield</span><span>Harley-Davidson</span><span>Kawasaki</span><span>BMW Motorrad</span><span>Ducati</span></div>
+
+<style>
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:24px}
+.tab{flex:none;min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+.brandbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:clamp(18px,3vw,36px)}
+.brandbox h3{font-size:34px;font-weight:700}
+.brandbox .tag{color:var(--red2);font-weight:600;margin:6px 0 12px}
+.models{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.models li{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:6px;padding:10px 12px;font-weight:600}
+.models small{display:block;color:var(--mute);font-weight:400}
+@media(max-width:760px){.brandbox{grid-template-columns:1fr}}
+</style>
+<section class="band" id="brands" style="background:var(--bg2)">
+ <div class="wrap">
+  <h2>Brands and models we service</h2>
+  <p class="lead">Pick your brand to see the models our technicians work on every week.</p>
+  <div class="tabs" role="tablist" id="brandTabs"></div>
+  <div class="brandbox" id="brandBox" role="tabpanel"></div>
+ </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card h3{display:flex;flex-direction:column;gap:4px}
+.price{font:700 20px Oswald,sans-serif;color:var(--red2);white-space:nowrap}
+.card ul{margin:0;padding-left:18px;color:var(--mute)}
+.card .btn{margin-top:auto;align-self:flex-start;min-height:44px}
+table{width:100%;border-collapse:collapse;margin-top:28px;background:var(--panel);border-radius:10px;overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#000;font:500 15px Oswald,sans-serif;letter-spacing:.5px}
+td.n,th.n{text-align:right;white-space:nowrap}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:9em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-8.5em;color:var(--mute)}}
+</style>
+<section class="band" id="services">
+ <div class="wrap">
+  <h2>Services and pricing</h2>
+  <p class="lead">Starting prices are shown upfront. You get a written estimate before any extra work begins.</p>
+  <div class="svc" id="svcCards"></div>
+  <table class="stack" aria-label="Periodic service price by brand">
+   <thead><tr><th>Periodic service</th><th>Includes</th><th class="n">From</th></tr></thead>
+   <tbody id="svcTable"></tbody>
+  </table>
+  <p class="note">Sample prices for this project; final rates are set by the garage.</p>
+ </div>
+</section>
+
+<style>
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);font:600 14px Barlow,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.build{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;text-align:left;color:inherit;font:inherit;padding:0}
+.build .pic{background:radial-gradient(ellipse at 50% 80%,#2a2a2e,#111 70%);aspect-ratio:5/3;display:grid;place-items:center;padding:10px}
+.build .pic svg{width:100%;height:100%}
+.build .t{padding:14px 16px}
+.build .t b{font:500 20px Oswald,sans-serif;display:block}
+.build .t span{color:var(--mute);font-size:14px}
+.build:hover{border-color:var(--red)}
+dialog{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:12px;max-width:760px;width:calc(100% - 32px);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+.dlg{padding:24px;display:grid;gap:16px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ba figure{margin:0;background:#111;border-radius:8px;padding:8px}.ba figcaption{font-size:13px;color:var(--mute);text-align:center}
+.close{justify-self:end;min-height:44px}
+@media(max-width:560px){.ba{grid-template-columns:1fr}}
+</style>
+<section class="band" id="builds" style="background:var(--bg2)">
+ <div class="wrap">
+  <h2>Custom builds</h2>
+  <p class="lead">Café racers, scramblers, bobbers and tourers. Explore build concepts and styling inspiration. Tap a build for details.</p>
+  <div class="filters" id="filters"></div>
+  <div class="gallery" id="gallery"></div>
+  <p class="note">Concept builds with illustrative stock motorcycle photography. Images do not represent completed Piston House projects.</p>
+ </div>
+ <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+</section>
+
+<style>
+.acc{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.item{background:#fff;color:#111;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.item .ic{background:#f1f1f1;aspect-ratio:4/3;display:grid;place-items:center;border-bottom:4px solid var(--red)}
+.item .ic svg{width:62%;height:auto}
+.item .b{padding:14px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.item b{font:500 19px Oswald,sans-serif}
+.item small{color:#555}
+.item .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px}
+.item .price{color:var(--red)}
+.item button{min-height:40px;padding:0 14px;border-radius:6px;border:2px solid #111;background:none;color:#111;font:600 14px Barlow,sans-serif;cursor:pointer}
+.item button:hover{background:#111;color:#fff}
+</style>
+<section class="band" id="accessories">
+ <div class="wrap">
+  <h2>Accessories</h2>
+  <p class="lead">Genuine and premium aftermarket parts, fitted in the workshop. Filter by your brand.</p>
+  <div class="filters" id="accFilters"></div>
+  <div class="acc" id="accGrid"></div>
+  <p class="note">Sample catalogue and prices for this project. Product icons are illustrative.</p>
+ </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{border-top:3px solid var(--red);padding-top:16px}
+.step::before{counter-increment:s;content:counter(s);font:700 40px Oswald,sans-serif;color:var(--red)}
+.step h3{margin:6px 0}.step p{color:var(--mute);margin:0}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px}
+@media(max-width:820px){.steps,.why{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps,.why{grid-template-columns:1fr}}
+</style>
+<section class="band" style="background:linear-gradient(180deg,var(--bg2),var(--bg))">
+ <div class="wrap">
+  <h2>How it works</h2>
+  <p class="lead">From booking to handover in four steps.</p>
+  <div class="steps">
+   <div class="step"><h3>Book online</h3><p>Pick your bike, the service and a time slot in under two minutes.</p></div>
+   <div class="step"><h3>We confirm</h3><p>We call or WhatsApp to confirm the slot and arrange pick-up if needed.</p></div>
+   <div class="step"><h3>Inspect and estimate</h3><p>A full check, then a written estimate. Nothing extra without your approval.</p></div>
+   <div class="step"><h3>Ride out</h3><p>Before and after photos, a test ride, and a 30-day workmanship warranty.</p></div>
+  </div>
+  <div class="why">
+   <div class="card"><h3>Big-bike tools</h3><p class="note" style="font-size:15px">Diagnostic scanners for BMW, Ducati, Harley and Kawasaki, and torque-correct fitting for every part.</p></div>
+   <div class="card"><h3>Transparent bills</h3><p class="note" style="font-size:15px">Published starting prices, itemised estimates and old parts returned on request.</p></div>
+   <div class="card"><h3>Paint and fabrication</h3><p class="note" style="font-size:15px">In-house custom paint, seat work and conversions, planned with you from sketch to ride.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.forms{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+form{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:10px;padding:clamp(18px,3vw,32px);display:grid;gap:14px}
+form h3{font-size:28px;font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Barlow,sans-serif;min-height:46px;padding:10px 12px;border-radius:6px;border:1px solid #3a3a40;background:#0f0f11;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+input[type=checkbox]{min-height:auto;width:20px;height:20px;accent-color:var(--red)}
+.check{display:flex;align-items:center;gap:10px;font-weight:500}
+.err{color:#ff6b62;font-size:13px;font-weight:500;min-height:0}
+.bad{border-color:#ff6b62}
+.ok{background:#0f2a14;border:1px solid #2e7d3a;border-radius:8px;padding:16px}
+.ok b{font:500 20px Oswald,sans-serif;display:block;margin-bottom:4px}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap}.thumbs img{width:64px;height:64px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+@media(max-width:860px){.forms{grid-template-columns:1fr}}@media(max-width:460px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="book" style="background:var(--bg2)">
+ <div class="wrap">
+  <h2>Book a service or start a build</h2>
+  <p class="lead">Demo forms: requests are validated locally but not transmitted. Fields marked * are required.</p>
+  <div class="forms">
+   <form id="bookForm" novalidate>
+    <h3>Book a Service</h3>
+    <div class="two"><label>Full name *<input name="name" autocomplete="name"><span class="err"></span></label>
+    <label>Phone *<input name="phone" inputmode="numeric" maxlength="10" autocomplete="tel"><span class="err"></span></label></div>
+    <label>Email *<input name="email" type="email" autocomplete="email"><span class="err"></span></label>
+    <div class="two"><label>Brand *<select name="brand" id="bBrand"></select><span class="err"></span></label>
+    <label>Model *<select name="model" id="bModel"></select><span class="err"></span></label></div>
+    <div class="two"><label>Registration no. *<input name="reg" placeholder="MH12AB1234" style="text-transform:uppercase"><span class="err"></span></label>
+    <label>Service type *<select name="type"><option value="">Choose</option><option>Periodic service</option><option>Repair or diagnostics</option><option>Accessory fitting</option><option>Pre-ride inspection</option></select><span class="err"></span></label></div>
+    <div class="two"><label>Preferred date *<input name="date" type="date" id="bDate"><span class="err"></span></label>
+    <label>Time slot *<select name="slot"><option value="">Choose</option><option>9:30 – 11:30 am</option><option>11:30 am – 1:30 pm</option><option>2:30 – 4:30 pm</option><option>4:30 – 6:30 pm</option></select><span class="err"></span></label></div>
+    <label class="check"><input type="checkbox" name="pickup"> Pick-up and drop within 15 km (₹499)</label>
+    <button class="btn" type="submit">Request Booking</button>
+    <div id="bookOk" aria-live="polite"></div>
+   </form>
+
+   <form id="customForm" novalidate>
+    <h3 id="custom">Custom Build Enquiry</h3>
+    <div class="two"><label>Full name *<input name="name"><span class="err"></span></label>
+    <label>Phone *<input name="phone" inputmode="numeric" maxlength="10"><span class="err"></span></label></div>
+    <div class="two"><label>Brand *<select name="brand" id="cBrand"></select><span class="err"></span></label>
+    <label>Model *<select name="model" id="cModel"></select><span class="err"></span></label></div>
+    <div class="two"><label>Build style *<select name="style"><option value="">Choose</option><option>Café racer</option><option>Scrambler</option><option>Bobber</option><option>Tourer</option><option>Custom paint only</option><option>Not sure yet</option></select><span class="err"></span></label>
+    <label>Budget *<select name="budget"><option value="">Choose</option><option>₹25,000 – 75,000</option><option>₹75,000 – 1,50,000</option><option>₹1,50,000 – 3,00,000</option><option>Above ₹3,00,000</option></select><span class="err"></span></label></div>
+    <label>Describe your idea *<textarea name="idea" placeholder="Colours, seat, exhaust, lights, bikes you like…"></textarea><span class="err"></span></label>
+    <label>Reference images (up to 4, 5 MB each)<input type="file" name="refs" id="refs" accept="image/*" multiple><span class="err"></span></label>
+    <div class="thumbs" id="thumbs"></div>
+    <button class="btn" type="submit">Send Enquiry</button>
+    <div id="customOk" aria-live="polite"></div>
+   </form>
+  </div>
+ </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px}
+.info{display:grid;gap:18px;align-content:start}
+.info div b{display:block;font:500 15px Oswald,sans-serif;color:var(--red2);letter-spacing:.5px}
+.map{position:relative;min-height:300px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#141416}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contact">
+ <div class="wrap">
+  <h2>Visit the workshop</h2>
+  <p class="lead">Ride in, or book ahead to skip the wait.</p>
+  <div class="contact">
+   <div class="info">
+    <div><b>ADDRESS</b>Piston House, Mundhwa Road, Mundhwa, Pune, Maharashtra 411036</div>
+    <div><b>HOURS</b>Monday to Saturday, 9:30 am – 8:00 pm<br>Sunday: closed (pick-ups by appointment)</div>
+    <div><b>PHONE AND WHATSAPP</b><a href="tel:+919822000000">+91 98220 00000</a></div>
+    <div><b>EMAIL</b><a href="mailto:hello@pistonhouse.in">hello@pistonhouse.in</a></div>
+    <p class="note">Sample contact details for this project.</p>
+   </div>
+   <div class="map" aria-label="Map showing Piston House in Mundhwa, near Koregaon Park and Kharadi">
+    <svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice">
+     <rect width="600" height="340" fill="#141416"/>
+     <path d="M-10 250 C120 230 200 280 330 240 S520 180 620 210" stroke="#1f3b52" stroke-width="22" fill="none"/>
+     <path d="M0 120 L600 150 M150 0 L210 340 M420 0 L380 340 M0 300 L600 60" stroke="#2c2c30" stroke-width="10" fill="none"/>
+     <path d="M0 120 L600 150" stroke="#3a3a40" stroke-width="4" fill="none"/>
+     <text x="40" y="100" fill="#a7a7ad" font-family="Barlow" font-size="15">Koregaon Park</text>
+     <text x="450" y="110" fill="#a7a7ad" font-family="Barlow" font-size="15">Kharadi</text>
+     <text x="440" y="320" fill="#a7a7ad" font-family="Barlow" font-size="15">Magarpatta</text>
+     <text x="70" y="226" fill="#5f87a6" font-family="Barlow" font-size="13">Mula-Mutha River</text>
+     <circle cx="300" cy="170" r="26" fill="#d7141a" opacity=".25"/>
+     <path d="M300 186 C288 170 282 162 282 152 A18 18 0 1 1 318 152 C318 162 312 170 300 186Z" fill="#d7141a"/>
+     <circle cx="300" cy="152" r="6" fill="#fff"/>
+     <rect x="322" y="140" width="118" height="28" rx="5" fill="#fff"/>
+     <text x="381" y="159" text-anchor="middle" fill="#111" font-family="Oswald" font-size="15">PISTON HOUSE</text>
+    </svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+footer{background:#000;border-top:3px solid var(--red);padding:40px max(5vw,16px) 28px;color:var(--mute)}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+footer h4{color:#fff;font:500 17px Oswald,sans-serif;margin:0 0 10px}
+footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:#fff}
+.copy{max-width:1240px;margin:28px auto 0;padding-top:16px;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:640px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer>
+ <div class="wrap">
+  <div><a class="logo" href="#home" style="padding:0;color:#fff">PISTON&nbsp;<span>HOUSE</span></a><p>Service, accessories and custom builds for Royal Enfield, Harley-Davidson, Kawasaki, BMW and Ducati. Mundhwa, Pune.</p></div>
+  <div><h4>Explore</h4><a href="#brands">Brands</a><a href="#services">Services</a><a href="#builds">Custom Builds</a><a href="#accessories">Accessories</a></div>
+  <div><h4>Get started</h4><a href="#book">Book a Service</a><a href="#custom">Custom Enquiry</a><a href="#contact">Contact</a></div>
+ </div>
+ <div class="copy">© 2026 Piston House. All rights reserved. · Reference photography via <a style="display:inline" href="https://unsplash.com/">Unsplash</a>.</div>
+</footer>
+<a class="wa" href="https://wa.me/919822000000" aria-label="Chat on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+
+<style>
+:root{--bg:#09090b;--bg2:#111114;--panel:#18181c;--line:#303036;--red:#e31b23;--mute:#b1b1b8}
+body{font-size:17px}.wrap{max-width:1280px}.band{padding-block:clamp(60px,8vw,112px)}
+.nav{background:rgba(9,9,11,.88);backdrop-filter:blur(20px)}.nav .wrap{max-width:1440px;margin:auto;padding-block:16px}.logo{letter-spacing:1.5px}.links{gap:26px}.links a{font-size:15px}
+.btn{border-radius:4px;letter-spacing:.5px;transition:transform .2s,background .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px #e31b2330}.btn.ghost{border-color:#ffffff55}
+.hero{min-height:720px;display:flex;align-items:center;background:linear-gradient(90deg,#09090b 0%,#09090bf2 24%,#09090b88 54%,#09090b15 100%),linear-gradient(0deg,#09090b 0%,transparent 40%),url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=2200&q=85') center right/cover no-repeat,#17171b}.hero .wrap{width:100%;grid-template-columns:1.2fr 1fr;min-height:540px}.hero h1{font-size:clamp(64px,8vw,116px);letter-spacing:-2px;text-shadow:0 4px 30px #0005}.hero p{color:#ddd;max-width:49ch}.stage{display:none}.hero .facts{border-top:1px solid #ffffff35;padding-top:24px;gap:32px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#ff555b;display:flex;align-items:center;gap:12px;margin-bottom:20px}.eyebrow:before{content:'';width:30px;height:2px;background:var(--red)}.strip{background:#151518;border-block:1px solid #343438;color:#d6d6da;gap:18px 48px;padding:28px 16px;font-size:18px;letter-spacing:1.5px}.strip span:hover{color:white}
+section:not(.hero) h2{font-size:clamp(36px,5vw,58px);text-transform:uppercase;letter-spacing:-.6px}section:not(.hero) h2:before{content:'';display:block;width:42px;height:4px;background:var(--red);margin-bottom:18px}.lead{margin-bottom:36px}.card,.brandbox,form,.build,.item{border-radius:12px;box-shadow:0 12px 32px #0002}.card,.build,.item{transition:transform .25s,border-color .25s,box-shadow .25s}.card:hover,.build:hover,.item:hover{transform:translateY(-5px);border-color:var(--red);box-shadow:0 15px 35px #0006}.svc{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.svc .card{padding:0 0 22px;overflow:hidden}.svc .card h3,.svc .card ul,.svc .card .btn{margin-inline:20px}.svc .card ul{margin-bottom:12px}.svc .card h3{font-size:25px}.service-photo{height:160px;width:100%;object-fit:cover;display:block;filter:saturate(.75)}.brandbox{background:linear-gradient(130deg,#202024,#141417);padding:32px}.brand-photo{width:100%;height:220px;object-fit:cover;border-radius:8px;margin-bottom:20px}.models li{border-left:1px solid var(--line);padding:15px}.models li:hover{border-color:var(--red)}.tab,.chip{transition:background .2s,border-color .2s}.chip:hover,.tab:hover{border-color:var(--red)}.chip[aria-pressed=true]{background:var(--red);color:white;border-color:var(--red)}.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.build .pic{padding:0;overflow:hidden;position:relative;aspect-ratio:16/10}.build .pic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.build:hover img{transform:scale(1.06)}.build .t{padding:20px}.build .t b{font-size:26px}.build .t span{display:block;margin-top:6px}.ba img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}.item{background:#18181c;color:var(--ink);border:1px solid var(--line)}.item .ic{background:linear-gradient(145deg,#eee,#bcbcc1)}.item .b{padding:18px}.item small{color:var(--mute)}.item button{border-color:#666;color:white}.item button:hover{background:var(--red);border-color:var(--red)}.item .price{color:#ff555b}.step{background:var(--panel);padding:22px;border-radius:8px}.step:before{content:'0' counter(s)}.forms{gap:28px}form{background:linear-gradient(140deg,#202024,#141417)}input,select,textarea{border-radius:5px}input:focus,select:focus,textarea:focus{border-color:var(--red)}.note{line-height:1.6}.photo-credit{font-size:12px;color:var(--mute);margin-top:18px}.photo-credit a{color:inherit}
+@media(max-width:1050px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.hero{min-height:650px;background-position:65% center}.hero .wrap{grid-template-columns:1fr;min-height:0}.hero h1{font-size:clamp(56px,12vw,86px)}.hero .facts{gap:20px}.brandbox{padding:20px}.nav .wrap{padding-block:10px}}@media(max-width:520px){.svc,.gallery{grid-template-columns:1fr}.hero{background-image:linear-gradient(90deg,#09090be8,#09090b88),url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1000&q=80')}.strip{gap:12px 24px;font-size:14px}}
+</style>
+<script>
+{
+const BRANDS={
+ "Royal Enfield":{tag:"Classic, roadster and adventure singles and twins",models:[["Classic 350","350 cc"],["Bullet 350","350 cc"],["Hunter 350","350 cc"],["Meteor 350","350 cc"],["Himalayan 450","452 cc"],["Guerrilla 450","452 cc"],["Interceptor 650","648 cc"],["Continental GT 650","648 cc"],["Super Meteor 650","648 cc"],["Shotgun 650","648 cc"]],about:"Oil service, valve clearance, carburettor and fuel-injection tuning, chain and sprocket kits, and café racer or scrambler conversions."},
+ "Harley-Davidson":{tag:"Cruisers, tourers and the X440",models:[["X440","440 cc"],["Nightster","975 cc"],["Sportster S","1252 cc"],["Fat Bob 114","1868 cc"],["Fat Boy 114","1868 cc"],["Heritage Classic","1868 cc"],["Street Glide","1923 cc"],["Pan America 1250","1252 cc"]],about:"Milwaukee-Eight and Revolution Max servicing, belt drive inspection, Stage 1 upgrades, touring seats and saddlebags."},
+ "Kawasaki":{tag:"Ninja, Z and Versys ranges",models:[["Ninja 300","296 cc"],["Ninja 500","451 cc"],["Z650","649 cc"],["Ninja 650","649 cc"],["Versys 650","649 cc"],["Z900","948 cc"],["Ninja ZX-6R","636 cc"],["Ninja ZX-10R","998 cc"]],about:"Throttle body sync, coolant and brake fluid service, quickshifter and slip-on exhaust fitting, track-day preparation."},
+ "BMW Motorrad":{tag:"GS adventure, roadsters and superbikes",models:[["G 310 R","313 cc"],["G 310 GS","313 cc"],["F 900 R","895 cc"],["F 900 GS","895 cc"],["R 1300 GS","1300 cc"],["R 18","1802 cc"],["S 1000 RR","999 cc"],["M 1000 RR","999 cc"]],about:"Boxer valve adjustment, final drive oil, ESA suspension checks, diagnostic scans and adventure touring kits."},
+ "Ducati":{tag:"Scrambler, Monster, Panigale and Multistrada",models:[["Scrambler Icon","803 cc"],["Scrambler Full Throttle","803 cc"],["Monster","937 cc"],["Panigale V2","955 cc"],["Panigale V4","1103 cc"],["Streetfighter V4","1103 cc"],["Multistrada V4","1158 cc"],["DesertX","937 cc"],["Diavel V4","1158 cc"]],about:"Desmo service and valve checks, timing belt replacement, DDA data reads, Termignoni exhaust fitting."}
+};
+const names=Object.keys(BRANDS);
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* bike illustration */
+const wheel=(x,fat)=>`<g><circle cx="${x}" cy="170" r="52" fill="none" stroke="#111" stroke-width="${fat?17:12}"/><circle cx="${x}" cy="170" r="${fat?40:44}" fill="none" stroke="#555" stroke-width="2"/><circle cx="${x}" cy="170" r="11" fill="#999"/>${[0,30,60,90,120,150].map(a=>`<line x1="${x}" y1="170" x2="${x+40*Math.cos(a*Math.PI/180)}" y2="${170+40*Math.sin(a*Math.PI/180)}" stroke="#777" stroke-width="1.5"/><line x1="${x}" y1="170" x2="${x-40*Math.cos(a*Math.PI/180)}" y2="${170-40*Math.sin(a*Math.PI/180)}" stroke="#777" stroke-width="1.5"/>`).join("")}</g>`;
+function bike(col,style,stock){
+ const fat=style==="Bobber",tour=style==="Tourer",scr=style==="Scrambler",cafe=style==="Café racer";
+ const seat=stock?'<path d="M112 100 Q140 92 182 98 L182 108 L108 110Z" fill="#222"/>'
+  :cafe?'<path d="M118 98 L180 98 L180 107 L112 109Z" fill="#3b2a20"/><path d="M104 88 Q108 108 122 108 L120 96Z" fill="'+col+'"/>'
+  :fat?'<path d="M140 104 Q160 96 182 102 L182 110 L138 112Z" fill="#4a2f1f"/>'
+  :scr?'<path d="M104 96 L182 96 L182 106 L100 106Z" fill="#6b4b33"/>'
+  :'<path d="M100 96 Q140 82 184 96 L184 108 L98 110Z" fill="#1a1a1a"/>';
+ const pipe=scr?'<path d="M215 150 Q210 118 160 112 L80 106" stroke="#d9d9d9" stroke-width="9" fill="none" stroke-linecap="round"/><rect x="70" y="98" width="46" height="16" rx="6" fill="#bbb"/>'
+  :'<path d="M205 168 Q170 186 80 182" stroke="#d9d9d9" stroke-width="9" fill="none" stroke-linecap="round"/><rect x="58" y="174" width="54" height="15" rx="7" fill="#c9c9c9"/>';
+ const extra=tour?'<path d="M278 64 L296 18 L312 22 L300 72Z" fill="#9ec9e8" opacity=".7"/><rect x="58" y="112" width="62" height="44" rx="8" fill="#222" stroke="#444"/>':'';
+ const bars=cafe?'<path d="M282 82 L262 86" stroke="#ccc" stroke-width="5"/>':'<path d="M284 70 L262 56" stroke="#ccc" stroke-width="5" stroke-linecap="round"/>';
+ return `<svg viewBox="0 0 400 240" role="img" aria-label="${esc(style||"Motorcycle")} illustration"><ellipse cx="200" cy="226" rx="175" ry="9" fill="#000" opacity=".5"/>${wheel(95,fat)}${wheel(305,fat)}
+ <path d="M95 170 L150 112 L250 112 L305 170" stroke="#2a2a2a" stroke-width="8" fill="none"/><path d="M95 170 L178 158" stroke="#2a2a2a" stroke-width="7"/>
+ <path d="M60 128 Q95 104 132 122" stroke="${stock?'#333':col}" stroke-width="7" fill="none"/>
+ <path d="M305 170 L276 72" stroke="#cfcfcf" stroke-width="8"/>${bars}
+ <rect x="160" y="120" width="76" height="52" rx="9" fill="#3a3a3a"/>${[130,140,150,160].map(y=>`<line x1="166" y1="${y}" x2="230" y2="${y}" stroke="#555" stroke-width="2"/>`).join("")}
+ <circle cx="214" cy="160" r="9" fill="#777"/>${pipe}
+ <path d="M176 92 Q216 62 268 84 L258 112 L182 112Z" fill="${stock?'#555':col}"/><path d="M190 86 Q218 72 250 82" stroke="#fff" stroke-opacity=".35" stroke-width="4" fill="none"/>
+ ${seat}<circle cx="292" cy="80" r="13" fill="#f3f3f3" stroke="#888" stroke-width="3"/>${extra}</svg>`;
+}
+$("#heroBike").innerHTML=bike("#d7141a","Café racer");
+
+const photos=["1558981806-ec527fa84c39","1568772585407-9361f9bf3a87","1558981852-426c6c22a060","1517846693594-1567da72af75","1558981359-219d6364c9c8","1609630875171-b1321377ee65"];
+function photo(i,alt,cls="",fallback=""){return `<img class="${cls}" src="https://images.unsplash.com/photo-${photos[i%photos.length]}?auto=format&fit=crop&w=900&q=82" alt="${esc(alt)}" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div hidden>${fallback}</div>`;}
+/* brands */
+const tabs=$("#brandTabs");
+tabs.innerHTML=names.map((n,i)=>`<button class="tab" role="tab" aria-selected="${i===0}" data-b="${esc(n)}">${esc(n)}</button>`).join("");
+function showBrand(n){const b=BRANDS[n];
+ tabs.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.b===n));
+ $("#brandBox").innerHTML=`<div>${photo(names.indexOf(n),"Motorcycle reference photograph","brand-photo",bike("#d7141a",""))}<h3>${esc(n)}</h3><p class="tag">${esc(b.tag)}</p><p style="color:var(--mute)">${esc(b.about)}</p><a class="btn" href="#book" data-pick="${esc(n)}">Book a ${esc(n)} service</a></div><ul class="models">${b.models.map(m=>`<li>${esc(m[0])}<small>${esc(m[1])}</small></li>`).join("")}</ul>`;}
+tabs.addEventListener("click",e=>{const t=e.target.closest(".tab");if(t)showBrand(t.dataset.b)});
+showBrand(names[0]);
+
+/* services */
+const SVC=[["Periodic service","₹2,000",["Engine oil and filter","Chain clean and lube","Brake and clutch check","40-point inspection"]],["Repairs and diagnostics","₹500",["Computer diagnostics","Electrical and wiring","Engine and clutch work","Accident repair"]],["Accessory fitting","₹300",["Crash guards and racks","Exhaust and lighting","Seats and mirrors","Correct torque fitting"]],["Custom builds and paint","₹25,000",["Café racer, scrambler, bobber","Custom paint and graphics","Cluster and LED upgrades","Design sketch first"]]];
+$("#svcCards").innerHTML=SVC.map((s,i)=>`<div class="card">${photo(i+2,"Motorcycle service reference","service-photo")}<h3>${s[0]} <span class="price">from ${s[1]}</span></h3><ul>${s[2].map(x=>`<li>${x}</li>`).join("")}</ul><a class="btn ghost" href="#book">Book now</a></div>`).join("");
+const TBL=[["Royal Enfield 350 / 450","Oil, filters, chain, brakes, 40-point check","₹2,000"],["Royal Enfield 650 twins","As above, plus valve check","₹3,200"],["Kawasaki","Oil, filters, coolant, throttle sync","₹4,500"],["Harley-Davidson","Oil, primary and transmission fluids, belt check","₹8,500"],["BMW Motorrad","Oil, final drive, diagnostics scan","₹9,500"],["Ducati","Oil, filters, Desmo check, diagnostics","₹12,000"]];
+$("#svcTable").innerHTML=TBL.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2]}</td></tr>`).join("");
+document.querySelectorAll(".stack td").forEach(c=>{c.dataset.l=c.closest("table").rows[0].cells[c.cellIndex].textContent});
+
+/* builds */
+const BUILDS=[["Crimson Café","Royal Enfield","Continental GT 650","Café racer","#d7141a"],["Desert Fox","Royal Enfield","Himalayan 450","Scrambler","#c98a3a"],["Midnight Bobber","Harley-Davidson","Nightster","Bobber","#1d1d1f"],["Iron Tourer","Harley-Davidson","Street Glide","Tourer","#7a0b10"],["Green Hornet","Kawasaki","Z650","Café racer","#3fae2a"],["Alpine GS","BMW Motorrad","R 1300 GS","Tourer","#e9e9e9"],["Rosso Scrambler","Ducati","Scrambler Icon","Scrambler","#e2231a"],["Steel Bob","Royal Enfield","Classic 350","Bobber","#6d7075"]];
+const STYLES=["All","Café racer","Scrambler","Bobber","Tourer"];
+let fStyle="All";
+$("#filters").innerHTML=STYLES.map(s=>`<button class="chip" aria-pressed="${s==="All"}" data-s="${s}">${s}</button>`).join("");
+function drawGallery(){$("#gallery").innerHTML=BUILDS.map((b,i)=>[b,i]).filter(([b])=>fStyle==="All"||b[3]===fStyle).map(([b,i])=>`<button class="build" data-i="${i}"><div class="pic">${photo(i,"Motorcycle styling inspiration","",bike(b[4],b[3]))}</div><div class="t"><b>${esc(b[0])}</b><span>${esc(b[1])} ${esc(b[2])} · ${esc(b[3])}</span></div></button>`).join("")}
+$("#filters").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;fStyle=c.dataset.s;$("#filters").querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));drawGallery()});
+$("#gallery").addEventListener("click",e=>{const c=e.target.closest(".build");if(!c)return;const b=BUILDS[c.dataset.i];
+ $("#dlgBody").innerHTML=`<h3 style="font-size:30px;font-weight:700">${esc(b[0])}</h3><p style="margin:0;color:var(--mute)">${esc(b[1])} ${esc(b[2])} proposed as a ${esc(b[3].toLowerCase())}: new paint, seat, exhaust and lighting.</p><div class="ba"><figure>${bike("#555","",true)}<figcaption>Stock concept illustration</figcaption></figure><figure>${photo(Number(c.dataset.i),"Motorcycle styling inspiration","",bike(b[4],b[3]))}<figcaption>Reference photo · not an actual after photo</figcaption></figure></div><button class="btn close" id="dlgClose">Close</button>`;
+ $("#dlg").showModal();$("#dlgClose").onclick=()=>$("#dlg").close();});
+$("#dlg").addEventListener("click",e=>{if(e.target===$("#dlg"))$("#dlg").close()});
+drawGallery();
+
+/* accessories */
+const IC={
+ helmet:'<svg viewBox="0 0 120 90"><path d="M18 62 A42 42 0 0 1 102 58 L102 72 L18 72Z" fill="#111"/><path d="M60 40 L100 44 L100 60 L58 60Z" fill="#d7141a"/><rect x="16" y="70" width="88" height="8" rx="3" fill="#333"/></svg>',
+ guard:'<svg viewBox="0 0 120 90"><path d="M20 20 Q60 6 100 20 L100 70 Q60 84 20 70Z" fill="none" stroke="#111" stroke-width="8" stroke-linejoin="round"/><path d="M20 45 L100 45" stroke="#d7141a" stroke-width="6"/></svg>',
+ exhaust:'<svg viewBox="0 0 120 90"><path d="M10 64 L40 52" stroke="#555" stroke-width="10" stroke-linecap="round"/><rect x="38" y="28" width="72" height="30" rx="14" transform="rotate(-18 74 43)" fill="#bfbfbf" stroke="#111" stroke-width="3"/><circle cx="104" cy="30" r="9" fill="#111"/></svg>',
+ pannier:'<svg viewBox="0 0 120 90"><rect x="22" y="14" width="76" height="66" rx="10" fill="#111"/><rect x="22" y="14" width="76" height="20" rx="8" fill="#333"/><rect x="50" y="38" width="20" height="8" rx="2" fill="#d7141a"/></svg>',
+ light:'<svg viewBox="0 0 120 90"><circle cx="50" cy="45" r="28" fill="#111"/><circle cx="50" cy="45" r="18" fill="#fff" stroke="#d7141a" stroke-width="4"/>'+[-20,0,20].map(a=>`<line x1="84" y1="${45+a}" x2="110" y2="${45+a*1.5}" stroke="#d7141a" stroke-width="4" stroke-linecap="round"/>`).join("")+'</svg>',
+ seat:'<svg viewBox="0 0 120 90"><path d="M10 52 Q30 30 70 36 Q100 40 112 50 L108 62 L12 64Z" fill="#111"/><path d="M24 48 L100 50" stroke="#d7141a" stroke-width="3" stroke-dasharray="6 5"/></svg>',
+ mirror:'<svg viewBox="0 0 120 90"><circle cx="70" cy="34" r="24" fill="#111"/><circle cx="70" cy="34" r="17" fill="#cfe3f0"/><path d="M52 52 L26 80" stroke="#111" stroke-width="7" stroke-linecap="round"/></svg>',
+ filter:'<svg viewBox="0 0 120 90"><ellipse cx="60" cy="45" rx="44" ry="30" fill="#111"/><ellipse cx="60" cy="45" rx="32" ry="20" fill="#d7141a"/>'+[36,46,56,66,76,86].map(x=>`<line x1="${x}" y1="30" x2="${x}" y2="60" stroke="#111" stroke-width="2"/>`).join("")+'</svg>',
+ tankbag:'<svg viewBox="0 0 120 90"><path d="M24 74 L32 22 Q60 12 88 22 L96 74Z" fill="#111"/><rect x="38" y="30" width="44" height="22" rx="4" fill="#cfe3f0" opacity=".8"/><path d="M30 64 L90 64" stroke="#d7141a" stroke-width="4"/></svg>'
+};
+const ACC=[["Full-face helmet (ECE 22.06)","All brands","helmet","₹14,500","All"],["Engine crash guard","Interceptor 650, Continental GT 650","guard","₹4,200","Royal Enfield"],["Slip-on exhaust","Z650, Ninja 650","exhaust","₹38,000","Kawasaki"],["Aluminium panniers (pair)","R 1300 GS, F 900 GS","pannier","₹58,000","BMW Motorrad"],["LED auxiliary lights","Himalayan 450, Multistrada V4","light","₹9,800","All"],["Touring seat","Street Glide, Fat Boy","seat","₹32,000","Harley-Davidson"],["Bar-end mirrors (pair)","Scrambler Icon, Monster","mirror","₹6,500","Ducati"],["Magnetic tank bag","All brands","tankbag","₹4,900","All"],["Termignoni slip-on","Panigale V2, Streetfighter V4","exhaust","₹1,45,000","Ducati"],["Stage 1 air cleaner","Sportster S, Nightster","filter","₹22,000","Harley-Davidson"]];
+let fAcc="All";
+$("#accFilters").innerHTML=["All",...names].map(n=>`<button class="chip" aria-pressed="${n==="All"}" data-a="${esc(n)}">${esc(n)}</button>`).join("");
+function drawAcc(){$("#accGrid").innerHTML=ACC.filter(a=>fAcc==="All"||a[4]===fAcc||a[4]==="All").map(a=>`<div class="item"><div class="ic">${IC[a[2]]}</div><div class="b"><b>${esc(a[0])}</b><small>Fits: ${esc(a[1])}</small><div class="row"><span class="price">${a[3]}</span><button data-acc="${esc(a[0])}">Enquire</button></div></div></div>`).join("")}
+$("#accFilters").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;fAcc=c.dataset.a;$("#accFilters").querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));drawAcc()});
+$("#accGrid").addEventListener("click",e=>{const b=e.target.closest("[data-acc]");if(!b)return;const f=$("#bookForm");f.elements.type.value="Accessory fitting";$("#book").scrollIntoView();setTimeout(()=>f.elements.name.focus(),400)});
+drawAcc();
+
+/* forms */
+function fillBrands(bSel,mSel){bSel.innerHTML='<option value="">Choose</option>'+names.map(n=>`<option>${esc(n)}</option>`).join("");
+ const upd=()=>{const b=BRANDS[bSel.value];mSel.innerHTML='<option value="">'+(b?"Choose":"Pick a brand first")+'</option>'+(b?b.models.map(m=>`<option>${esc(m[0])}</option>`).join(""):"")};
+ bSel.addEventListener("change",upd);upd();return upd}
+const updB=fillBrands($("#bBrand"),$("#bModel"));fillBrands($("#cBrand"),$("#cModel"));
+document.addEventListener("click",e=>{const p=e.target.closest("[data-pick]");if(p){$("#bBrand").value=p.dataset.pick;updB()}});
+const d=new Date(),today=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+$("#bDate").min=today;
+const rules={name:v=>v.trim().length>=2||"Enter your name",phone:v=>/^[6-9]\d{9}$/.test(v)||"Enter a valid 10-digit mobile number",
+ email:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)||"Enter a valid email",brand:v=>!!v||"Choose a brand",model:v=>!!v||"Choose a model",
+ reg:v=>/^[A-Z]{2}\s?\d{1,2}\s?[A-Z]{0,3}\s?\d{4}$/i.test(v.trim())||"Enter a registration number like MH12AB1234",type:v=>!!v||"Choose a service type",
+ date:v=>(!!v&&v>=today)||"Choose today or a later date",slot:v=>!!v||"Choose a time slot",style:v=>!!v||"Choose a build style",
+ budget:v=>!!v||"Choose a budget range",idea:v=>v.trim().length>=15||"Tell us a little more (at least 15 characters)"};
+function check(f){let first=null;
+ f.querySelectorAll("input[name],select[name],textarea[name]").forEach(el=>{const r=rules[el.name];if(!r)return;const res=r(el.value),err=el.parentElement.querySelector(".err");
+  if(res===true){el.classList.remove("bad");el.removeAttribute("aria-invalid");err.textContent=""}else{el.classList.add("bad");el.setAttribute("aria-invalid","true");err.textContent=res;first=first||el}});
+ if(first)first.focus();return !first}
+document.querySelectorAll("form").forEach(f=>f.addEventListener("input",e=>{if(e.target.classList.contains("bad")){const r=rules[e.target.name];if(r&&r(e.target.value)===true){e.target.classList.remove("bad");e.target.parentElement.querySelector(".err").textContent=""}}}));
+$("#bookForm").addEventListener("submit",e=>{e.preventDefault();const f=e.target;if(!check(f))return;
+ $("#bookOk").innerHTML=`<div class="ok"><b>Demo booking request</b>${esc(f.elements.name.value)}, your ${esc(f.elements.brand.value)} ${esc(f.elements.model.value)} is requested for ${esc(f.elements.type.value.toLowerCase())} on ${esc(f.elements.date.value)}, ${esc(f.elements.slot.value)}${f.elements.pickup.checked?", with pick-up":""}. No request has been transmitted. Contact entered: ${esc(f.elements.phone.value)}.</div>`;f.reset();updB()});
+const refs=$("#refs");
+refs.addEventListener("change",()=>{const err=refs.parentElement.querySelector(".err");const files=[...refs.files];err.textContent="";
+ if(files.length>4){err.textContent="Choose up to 4 images";refs.value="";$("#thumbs").innerHTML="";return}
+ if(files.some(x=>x.size>5*1024*1024)){err.textContent="Each image must be under 5 MB";refs.value="";$("#thumbs").innerHTML="";return}
+ $("#thumbs").innerHTML="";files.forEach(x=>{const i=document.createElement("img");i.alt=x.name;i.src=URL.createObjectURL(x);$("#thumbs").appendChild(i)})});
+$("#customForm").addEventListener("submit",e=>{e.preventDefault();const f=e.target;if(!check(f))return;
+ $("#customOk").innerHTML=`<div class="ok"><b>Demo enquiry</b>Thanks ${esc(f.elements.name.value)}. No enquiry has been transmitted. Your concept is a ${esc(f.elements.style.value.toLowerCase())} ${esc(f.elements.brand.value)} ${esc(f.elements.model.value)}.</div>`;f.reset();$("#thumbs").innerHTML="";$("#cModel").innerHTML='<option value="">Pick a brand first</option>'});
+
+/* nav */
+const links=$("#links"),burger=$("#burger");
+burger.addEventListener("click",()=>{const o=links.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
+links.addEventListener("click",e=>{if(e.target.closest("a")){links.classList.remove("open");burger.setAttribute("aria-expanded","false")}});
+}
+</script>
+</body>
+</html>
